@@ -1,7 +1,7 @@
 {
-  "versionCode": 79004,
-  "versionName": "V14（79004）",
-  "releaseNotes": "新增在线更新。首次升级默认启用 KD音源3，KD音源1和2保留备用。",
-  "downloadUrl": "https://share.feijipan.com/s/mqfe9CJ9",
-  "sha256": "3f4bcd5becaaaf0fc7e66af75a5f98e55263e48ecc8a1d045962a6611330f87c"
+  "versionCode": 79005,
+  "versionName": "V15（79005）",
+  "releaseNotes": "资料库新增「我的听歌排行榜」，可按播放次数查看歌曲和歌手，并直接点歌。首页新增「猜你喜欢」和「每日推荐」，根据收藏和播放记录选歌。本次从 79004 升级需手动下载安装，之后支持小飞机网盘更新。",
+  "downloadUrl": "https://share.feijipan.com/s/uKf69Mk6",
+  "sha256": "f074e009959667c9c2a9999de903f48a4dd25f46a11a1089172642210aa3c834"
 }
