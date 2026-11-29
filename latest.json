@@ -1,7 +1,7 @@
 {
-  "versionCode": 79005,
-  "versionName": "V15（79005）",
-  "releaseNotes": "资料库新增「我的听歌排行榜」，可按播放次数查看歌曲和歌手，并直接点歌。首页新增「猜你喜欢」和「每日推荐」，根据收藏和播放记录选歌。本次从 79004 升级需手动下载安装，之后支持小飞机网盘更新。",
-  "downloadUrl": "https://share.feijipan.com/s/uKf69Mk6",
-  "sha256": "f074e009959667c9c2a9999de903f48a4dd25f46a11a1089172642210aa3c834"
+  "versionCode": 79006,
+  "versionName": "V16（79006）",
+  "releaseNotes": "歌曲搜索新增歌手资料卡，点击可浏览并播放歌手歌曲。首页、搜索及资料库采用统一圆角样式。主题与外观新增底色透明度，默认 50%。下载管理支持多选、全选和两种批量删除方式。",
+  "downloadUrl": "https://share.feijipan.com/s/CTf6rjfw",
+  "sha256": "412c4ca574ee75d86d6a8abd17cd7398481237b563bd876181a8ac5e2edc49e8"
 }
