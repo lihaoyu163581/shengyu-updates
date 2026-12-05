@@ -1,7 +1,7 @@
 {
-  "versionCode": 79006,
-  "versionName": "V16（79006）",
-  "releaseNotes": "歌曲搜索新增歌手资料卡，点击可浏览并播放歌手歌曲。首页、搜索及资料库采用统一圆角样式。主题与外观新增底色透明度，默认 50%。下载管理支持多选、全选和两种批量删除方式。",
-  "downloadUrl": "https://share.feijipan.com/s/CTf6rjfw",
-  "sha256": "412c4ca574ee75d86d6a8abd17cd7398481237b563bd876181a8ac5e2edc49e8"
+  "versionCode": 79007,
+  "versionName": "V17（79007）",
+  "releaseNotes": "主题与外观新增控件底色透明度调节，默认 50%。新版支持在应用内下载后续更新，并在校验通过后交由系统安装。",
+  "downloadUrl": "https://share.feijipan.com/s/F8gAf7F4",
+  "sha256": "fc75baaef9e3a5efb9a09fba8a4b650ee1b41e12e7de0337a7d0ee2f6accff1f"
 }
