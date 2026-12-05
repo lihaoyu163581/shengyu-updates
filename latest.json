@@ -1,7 +1,7 @@
 {
-  "versionCode": 79007,
-  "versionName": "V17（79007）",
-  "releaseNotes": "主题与外观新增控件底色透明度调节，默认 50%。新版支持在应用内下载后续更新，并在校验通过后交由系统安装。",
-  "downloadUrl": "https://share.feijipan.com/s/F8gAf7F4",
-  "sha256": "fc75baaef9e3a5efb9a09fba8a4b650ee1b41e12e7de0337a7d0ee2f6accff1f"
+  "versionCode": 79008,
+  "versionName": "V18（79008）",
+  "releaseNotes": "修复「猜你喜欢」和「每日推荐」中部分歌曲的专辑封面缩略图缺失。",
+  "downloadUrl": "https://share.feijipan.com/s/pwgAJ8OO",
+  "sha256": "1053f8292b8f57ca364ad676fa4248efc155e34a639603aa0c9bdb11da956ea5"
 }
