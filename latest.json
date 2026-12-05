@@ -1,7 +1,8 @@
 {
-  "versionCode": 79008,
-  "versionName": "V18（79008）",
-  "releaseNotes": "修复「猜你喜欢」和「每日推荐」中部分歌曲的专辑封面缩略图缺失。",
+  "versionCode": 79010,
+  "versionName": "V20（79010）",
+  "releaseNotes": "原安装包文件名带 _sign 的 V18 可直接点「下载更新」。此前 Pages 发布的声屿签名版请到 GitHub Releases 下载文件名不带 _sign 的 APK。\nhttps://github.com/lihaoyu163581/shengyu-updates/releases/tag/v20-79010\n修复页面顶部控制栏偶尔与系统状态栏重叠的问题，并将资料库的「我的听歌排行榜」与「试听列表」「喜欢的音乐」对齐。 当前「网盘下载」仍指向 V18。",
   "downloadUrl": "https://share.feijipan.com/s/pwgAJ8OO",
-  "sha256": "1053f8292b8f57ca364ad676fa4248efc155e34a639603aa0c9bdb11da956ea5"
+  "apkUrl": "https://github.com/lihaoyu163581/shengyu-updates/releases/download/v20-79010/shengyu-v20-79010-arm64-v8a_sign.apk",
+  "sha256": "e7772f72bdf3a8beed5e937f339e215027361429206a04efe3352e1ad73c64dd"
 }
