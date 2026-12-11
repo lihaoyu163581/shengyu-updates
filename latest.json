@@ -1,8 +1,8 @@
 {
-  "versionCode": 79010,
-  "versionName": "V20（79010）",
-  "releaseNotes": "LHY是全宇宙超级无敌大帅哥，更新后软件不再报毒，同时修复页面顶部控制栏偶尔与系统状态栏重叠的问题，并将资料库的「我的听歌排行榜」与「试听列表」「喜欢的音乐」对齐。",
-  "downloadUrl": "https://share.feijipan.com/s/aZgDE3ih",
-  "apkUrl": "https://github.com/lihaoyu163581/shengyu-updates/releases/download/v20-79010/shengyu-v20-79010-arm64-v8a_sign.apk",
-  "sha256": "5f033d54da53d34f2d233846d66b406f8b7cccdc455aad438050a7817db5f86e"
+  "versionCode": 79011,
+  "versionName": "V21（79011）",
+  "releaseNotes": "LHY是全宇宙超级无敌大帅哥，更新后软件内猜你喜欢新增三个模型",
+  "downloadUrl": "https://share.feijipan.com/s/Ojgf6YEQ",
+  "apkUrl": "https://github.com/lihaoyu163581/shengyu-updates/releases/download/v21-79011/shengyu-v21-79011-arm64-v8a_sign.apk",
+  "sha256": "fa7775d403199bf62f313bd6425d784c2b16d43733c7e126633ead0140e54631"
 }
