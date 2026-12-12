@@ -1,3 +1,148 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "xinghai",
+      "name": "星海音乐源",
+      "revision": 1,
+      "sourceVersion": "v3.2.15",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/xinghai-r1.js",
+      "sha256": "807d6157e4fd7cdd05b8727efd73778b54a3b05a0b5e4c6bb28dedc0668e94e9"
+    },
+    {
+      "id": "changqing-svip",
+      "name": "长青SVIP音源(二改修复版)",
+      "revision": 1,
+      "sourceVersion": "v1.2.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/changqing-svip-r1.js",
+      "sha256": "48d5fed8b46344e9298d55427382ce573485a264a2ae287ed829e2f2548223e8"
+    },
+    {
+      "id": "jiexiang",
+      "name": "杰翔聚合音源",
+      "revision": 1,
+      "sourceVersion": "2.3.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/jiexiang-r1.js",
+      "sha256": "46a151119f72e2b04e7fa1a42baf2208f82be5d94c0c1b580eab5b23e754149d"
+    },
+    {
+      "id": "molan",
+      "name": "墨澜聚合音源",
+      "revision": 1,
+      "sourceVersion": "2.3.4",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/molan-r1.js",
+      "sha256": "328e06c473dfc0ba6de338a7b04f00e3b67a69f59205ca6903d553a80b57c706"
+    },
+    {
+      "id": "yecao",
+      "name": "野草🌾",
+      "revision": 1,
+      "sourceVersion": "1.0.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/yecao-r1.js",
+      "sha256": "dfbba18d9e949a9fcfc74e4ca8a8be64ae7105524110314ed29159372307ce3f"
+    },
+    {
+      "id": "kh-test",
+      "name": "K×H测试",
+      "revision": 1,
+      "sourceVersion": "1.7.17",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/kh-test-r1.js",
+      "sha256": "5c0fd239110e4835533d7f289ad895cae2ded3917af501db0650f08f592265ea"
+    },
+    {
+      "id": "yehua",
+      "name": "野花🌷",
+      "revision": 1,
+      "sourceVersion": "1.0.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/yehua-r1.js",
+      "sha256": "4f677c4c655ffe353116db8921fd8b14aa06bb6c94787f317863ec33a637e2c4"
+    },
+    {
+      "id": "hyw-beta",
+      "name": "HYWmusic_beta_公益测试",
+      "revision": 1,
+      "sourceVersion": "v0.74.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/hyw-beta-r1.js",
+      "sha256": "cc5150108b833a2e1d92a0d43cca7667e571055043c51bcfca1348cca610c681"
+    },
+    {
+      "id": "aggregate-cf",
+      "name": "聚合API接口 (CF)",
+      "revision": 1,
+      "sourceVersion": "3",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/aggregate-cf-r1.js",
+      "sha256": "f7a661f01af7ea23035d5fac3b89d7c756372fc8a64bbfd649918f8a101cbf33"
+    },
+    {
+      "id": "yuningxi-pro",
+      "name": "lx-玉宁熙-Pro",
+      "revision": 1,
+      "sourceVersion": "v1.2.2",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/yuningxi-pro-r1.js",
+      "sha256": "9ddcc32f55ba1981166f16bf55c03c43165b098932208a5fb4c9c64192650f0c"
+    },
+    {
+      "id": "yuxi",
+      "name": "屿溪-终章",
+      "revision": 1,
+      "sourceVersion": "0.0.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/yuxi-r1.js",
+      "sha256": "b45e05b8c043f0e715f9856ea400707bdf131b9c05b5014e1de9d0821a9972a7"
+    },
+    {
+      "id": "lx-animemusic",
+      "name": "lx-animemusic",
+      "revision": 1,
+      "sourceVersion": "3.0.1",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/lx-animemusic-r1.js",
+      "sha256": "cb26455f3d08be3d9fa034740a8d4bf186caf6c4200493c096026a6e2c3d0fa8"
+    },
+    {
+      "id": "hello-world",
+      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+      "revision": 1,
+      "sourceVersion": "260925",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/hello-world-r1.js",
+      "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723"
+    },
+    {
+      "id": "hyw-public",
+      "name": "HYWmusic_公益版",
+      "revision": 1,
+      "sourceVersion": "v1.2.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/hyw-public-r1.js",
+      "sha256": "0f48bdab4205e4423397f970b926565085a5af4f3b8a8a19f4cdc0e755647cd5"
+    },
+    {
+      "id": "anni",
+      "name": "安妮独家音源",
+      "revision": 1,
+      "sourceVersion": "v5",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/anni-r1.js",
+      "sha256": "337376552140487185c66eb3d7ffc2fc162135ed6f5a4fe683ee37f1b1799d2a"
+    },
+    {
+      "id": "aya",
+      "name": "aya",
+      "revision": 1,
+      "sourceVersion": "v1.0.2",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/aya-r1.js",
+      "sha256": "a72f8a06e6aedc5ec822ed3152deb15809408849c8089f559d24984d966deab9"
+    },
+    {
+      "id": "lightweight",
+      "name": "轻量音源（四平台多源并行）",
+      "revision": 1,
+      "sourceVersion": "2.1.0",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/lightweight-r1.js",
+      "sha256": "f5d589c4ebe583800b25fe12e35dfd4f807f1758bfbea83054df4b9a4f95aa29"
+    },
+    {
+      "id": "hei-music",
+      "name": "Hei Music聚合源",
+      "revision": 1,
+      "sourceVersion": "v2.2.2-261031-fix",
+      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/hei-music-r1.js",
+      "sha256": "cd87938c782444dbb238d21b1f3f1a88a59c16e2905d3ed41e8a65c49dc77b62"
+    }
+  ]
 }
