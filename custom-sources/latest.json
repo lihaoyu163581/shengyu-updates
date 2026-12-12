@@ -1,13 +1,6 @@
 {
   "sources": [
     {
-      "id": "fish_music",
-      "name": "KD音乐",
-      "revision": 1,
-      "sourceVersion": "v1.9.0",
-      "url": "https://lihaoyu163581.github.io/shengyu-updates/custom-sources/releases/fish music-r1.js",
-      "sha256": "a711e152c4f28c32fd46b38839a70f476e0b669905773a90e2ce63246136af47"
-    {
       "id": "xinghai",
       "name": "星海音乐源",
       "revision": 1,
