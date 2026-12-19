@@ -1,8 +1,8 @@
 {
-  "versionCode": 79023,
-  "versionName": "V33（79023）",
+  "versionCode": 79025,
+  "versionName": "V35（79025）",
   "releaseNotes": "LHY最帅，更新一些发现的问题，修复网易云搜索为空，必须更新，不更新不让用！！！！！！！！！！！！！！！！！！",
-  "downloadUrl": "https://share.feijipan.com/s/aChQK7UB",
-  "apkUrl": "https://github.com/lihaoyu163581/shengyu-updates/releases/download/V33-79023/shengyu-v33-79023-arm64-v8a_sign.apk",
-  "sha256": "f05d9820e98e65ca9633b820211dac2f21e7c166d01277bc50fc6a15ee4f52f8"
+  "downloadUrl": "https://share.feijipan.com/s/Fuh32b1A",
+  "apkUrl": "https://github.com/lihaoyu163581/shengyu-updates/releases/download/V35-79025/shengyu-v35-79025-arm64-v8a_sign-final2.apk",
+  "sha256": "e117fcc6e36e9a2f66d036f27f7b29935e8f1699b6a9a972a0feb57b77004273"
 }
